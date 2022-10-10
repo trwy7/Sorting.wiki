@@ -1,1 +1,1 @@
-epic gamer
+welcome to the wiki

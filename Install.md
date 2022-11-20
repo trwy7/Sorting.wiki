@@ -1,4 +1,4 @@
-# Recommended install
+# Recommended installer
 
 Download the latest onlineinstaller.bat from [here](https://github.com/trey7658/Sorting/releases/).
 
